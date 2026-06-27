@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw dataset (download from Kaggle — too large to commit)
+data/raw/
+
+# Trained model binaries
+*.pkl
+*.joblib
+
+# Secrets
+.env
+
+# GSD / planning artifacts
+.planning/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

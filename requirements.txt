@@ -1,0 +1,17 @@
+# Core
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+
+# Gradient boosting models
+xgboost
+lightgbm
+
+# App
+streamlit
+
+# Notebooks
+jupyter
